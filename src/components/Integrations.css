@@ -1,0 +1,308 @@
+/* ============================================
+   Integrations Section - Neumorphic Design
+   ============================================ */
+
+.integrations-section {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #e0e5ec 0%, #f5f7fa 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.integrations-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   Header
+   ============================================ */
+
+.integrations-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.integrations-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.integrations-subtitle {
+  font-size: 1.25rem;
+  color: #64748b;
+  font-weight: 400;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   Grid Layout
+   ============================================ */
+
+.integrations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+/* ============================================
+   Integration Cards - Neumorphic Design
+   ============================================ */
+
+.integration-card {
+  position: relative;
+  background: #e0e5ec;
+  border-radius: 24px;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  cursor: pointer;
+
+  /* Neumorphic shadow */
+  box-shadow:
+    12px 12px 24px rgba(163, 177, 198, 0.6),
+    -12px -12px 24px rgba(255, 255, 255, 0.8);
+
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.integration-card:hover {
+  box-shadow:
+    16px 16px 32px rgba(163, 177, 198, 0.7),
+    -16px -16px 32px rgba(255, 255, 255, 0.9);
+}
+
+/* Active/Pressed state */
+.integration-card:active {
+  box-shadow:
+    inset 6px 6px 12px rgba(163, 177, 198, 0.4),
+    inset -6px -6px 12px rgba(255, 255, 255, 0.6);
+}
+
+/* ============================================
+   Coming Soon Badge
+   ============================================ */
+
+.coming-soon-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  box-shadow:
+    4px 4px 8px rgba(163, 177, 198, 0.4),
+    -2px -2px 6px rgba(255, 255, 255, 0.5);
+  z-index: 2;
+}
+
+/* ============================================
+   Logo Container
+   ============================================ */
+
+.logo-container {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.integration-logo {
+  max-width: 80%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Hover effect - full color */
+.integration-card:hover .integration-logo {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* ============================================
+   Integration Name
+   ============================================ */
+
+.integration-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #334155;
+  text-align: center;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.integration-card:hover .integration-name {
+  color: #667eea;
+}
+
+/* ============================================
+   Footer
+   ============================================ */
+
+.integrations-footer {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.footer-text {
+  font-size: 1rem;
+  color: #94a3b8;
+  font-style: italic;
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .integrations-section {
+    padding: 80px 16px;
+  }
+
+  .integrations-title {
+    font-size: 2.25rem;
+  }
+
+  .integrations-subtitle {
+    font-size: 1.125rem;
+  }
+
+  .integrations-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+  }
+
+  .integration-card {
+    padding: 32px 24px;
+    min-height: 200px;
+  }
+
+  .logo-container {
+    height: 100px;
+  }
+
+  .integration-name {
+    font-size: 1.125rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .integrations-section {
+    padding: 60px 16px;
+  }
+
+  .integrations-header {
+    margin-bottom: 40px;
+  }
+
+  .integrations-title {
+    font-size: 2rem;
+  }
+
+  .integrations-subtitle {
+    font-size: 1rem;
+  }
+
+  .integrations-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .integration-card {
+    padding: 28px 20px;
+    min-height: 180px;
+  }
+
+  .logo-container {
+    height: 90px;
+    margin-bottom: 16px;
+  }
+
+  .coming-soon-badge {
+    font-size: 0.7rem;
+    padding: 5px 12px;
+    top: 12px;
+    right: 12px;
+  }
+}
+
+/* ============================================
+   Accessibility
+   ============================================ */
+
+/* Focus styles for keyboard navigation */
+.integration-card:focus {
+  outline: 3px solid #667eea;
+  outline-offset: 4px;
+}
+
+/* Reduced motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  .integration-card,
+  .integration-logo,
+  .integration-name {
+    transition: none;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .integrations-title {
+    -webkit-text-fill-color: #2c3e50;
+  }
+
+  .integration-card {
+    border: 2px solid #334155;
+  }
+}
+
+/* Print styles */
+@media print {
+  .integrations-section {
+    background: white;
+    padding: 40px 0;
+  }
+
+  .integration-card {
+    box-shadow: none;
+    border: 1px solid #e2e8f0;
+    break-inside: avoid;
+  }
+
+  .integration-logo {
+    filter: grayscale(0%);
+    opacity: 1;
+  }
+
+  .coming-soon-badge {
+    background: #334155;
+    box-shadow: none;
+  }
+}

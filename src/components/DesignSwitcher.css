@@ -1,0 +1,133 @@
+/* ==========================================
+   Design Switcher - Master Navigation
+   ========================================== */
+
+.design-switcher {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+.design-switcher-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.design-switcher-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.label-icon {
+  font-size: 1.25rem;
+}
+
+.design-switcher-options {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.design-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.design-option:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.design-option.active {
+  background: linear-gradient(135deg, #00b8b0 0%, #0ea5e9 100%);
+  border-color: transparent;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 184, 176, 0.4);
+}
+
+.design-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+.design-option.active .design-number {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.design-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.design-name {
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 1.2;
+}
+
+.design-subtitle {
+  font-size: 0.7rem;
+  opacity: 0.7;
+  line-height: 1.2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .design-switcher-container {
+    flex-direction: column;
+    padding: 10px 16px;
+    gap: 12px;
+  }
+
+  .design-switcher-options {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .design-option {
+    padding: 6px 12px;
+  }
+
+  .design-info {
+    display: none;
+  }
+
+  .design-number {
+    width: 32px;
+    height: 32px;
+  }
+}

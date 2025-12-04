@@ -1,0 +1,129 @@
+/* Features Section Styles */
+
+.features-section {
+  padding: 5rem 1.5rem;
+  background-color: #e8f0f8;
+}
+
+.features-container {
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.features-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.features-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.features-divider {
+  width: 6rem;
+  height: 0.25rem;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #00b8b0 0%, #0ea5e9 100%);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.feature-card {
+  position: relative;
+  padding: 2rem;
+  border-radius: 1rem;
+  background: #e8f0f8;
+  box-shadow: 6px 6px 14px rgba(163, 177, 198, 0.4), -6px -6px 14px rgba(255, 255, 255, 0.8);
+}
+
+.feature-icon-wrapper {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 0.75rem;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #00b8b0 0%, #0ea5e9 100%);
+  box-shadow: 0 8px 16px rgba(0, 184, 176, 0.2);
+}
+
+.feature-icon {
+  width: 2rem;
+  height: 2rem;
+  color: white;
+  stroke-width: 2;
+}
+
+.feature-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 0.75rem;
+}
+
+.feature-description {
+  color: #4b5563;
+  line-height: 1.625;
+}
+
+.feature-card-overlay {
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+  pointer-events: none;
+  background: linear-gradient(135deg, rgba(0, 184, 176, 0.1) 0%, rgba(14, 165, 233, 0.1) 100%);
+}
+
+/* Responsive breakpoints */
+
+/* Tablet and up (md: 768px) */
+@media (min-width: 768px) {
+  .features-section {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+
+  .features-title {
+    font-size: 3rem;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+
+  .feature-title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Desktop and up (lg: 1024px) */
+@media (min-width: 1024px) {
+  .features-section {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Reduced motion support for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,144 @@
+/* Navbar Component Styles */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  padding: 1rem;
+}
+
+.navbar-container {
+  max-width: 56rem; /* 896px - equivalent to max-w-4xl */
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1rem 2rem;
+  border-radius: 9999px;
+  background-color: #e8f0f8;
+}
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.navbar-logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #00b8b0;
+  text-decoration: none;
+}
+
+/* Desktop Navigation */
+.nav-links {
+  display: none;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #334155; /* slate-700 */
+  text-decoration: none;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #14b8a6; /* teal-500 */
+}
+
+/* CTA Button */
+.nav-cta {
+  margin-left: 1rem;
+  padding: 0.625rem 1.5rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+  background: linear-gradient(135deg, #00b8b0 0%, #0ea5e9 100%);
+  box-shadow: 3px 3px 8px rgba(0, 184, 176, 0.3), -2px -2px 6px rgba(255, 255, 255, 0.8);
+  border: none;
+  cursor: pointer;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  display: block;
+  padding: 0.5rem;
+  border-radius: 9999px;
+  color: #00b8b0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.mobile-menu-btn-closed {
+  box-shadow: 2px 2px 5px rgba(163, 177, 198, 0.5), -2px -2px 5px rgba(255, 255, 255, 0.8);
+}
+
+.mobile-menu-btn-open {
+  box-shadow: inset 2px 2px 5px rgba(163, 177, 198, 0.5), inset -2px -2px 5px rgba(255, 255, 255, 0.8);
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  overflow: hidden;
+}
+
+.mobile-menu-content {
+  padding-top: 1.5rem;
+  padding-bottom: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.mobile-nav-link {
+  display: block;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #334155; /* slate-700 */
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.mobile-nav-link:hover {
+  background-color: #f0fdfa; /* teal-50 */
+}
+
+.mobile-nav-cta {
+  display: block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: white;
+  text-align: center;
+  margin-top: 1rem;
+  background: linear-gradient(135deg, #00b8b0 0%, #0ea5e9 100%);
+  text-decoration: none;
+}
+
+/* Responsive Breakpoints */
+@media (min-width: 768px) {
+  .nav-links {
+    display: flex;
+  }
+
+  .mobile-menu-btn {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: none;
+  }
+}

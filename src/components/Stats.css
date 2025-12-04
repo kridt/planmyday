@@ -1,0 +1,159 @@
+/* Stats Section - Neumorphic Design System */
+
+/* ===== SECTION CONTAINER ===== */
+.stats-section {
+  background-color: #e8f0f8;
+  padding: 5rem 2rem;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stats-container {
+  max-width: 80rem;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== HEADER ===== */
+.stats-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.stats-title {
+  font-size: 2.25rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.stats-subtitle {
+  font-size: 1.25rem;
+  color: #546e7a;
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== STATS GRID ===== */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+/* ===== STAT CARD ===== */
+.stat-card {
+  background-color: #e8f0f8;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+  transition: all 300ms;
+  box-shadow: 6px 6px 14px rgba(163, 177, 198, 0.4), -6px -6px 14px rgba(255, 255, 255, 0.8);
+}
+
+.stat-card-content {
+  position: relative;
+  z-index: 10;
+}
+
+/* Gradient overlay for hover effect */
+.stat-card-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to bottom right, #00b8b0, #00d4cc);
+}
+
+/* ===== ICON CONTAINER ===== */
+.stat-icon-container {
+  width: 4rem;
+  height: 4rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1.5rem;
+  border-radius: 1rem;
+  background-color: #e8f0f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 2px 2px 5px rgba(163, 177, 198, 0.4), inset -2px -2px 5px rgba(255, 255, 255, 0.8);
+}
+
+/* ===== NUMBER & LABEL ===== */
+.stat-number {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 1.125rem;
+  color: #546e7a;
+  text-align: center;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+/* ===== CTA SECTION ===== */
+.stats-cta {
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.stats-cta-button {
+  background-color: #e8f0f8;
+  color: #00b8b0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  padding: 1rem 2.5rem;
+  border: 0;
+  border-radius: 1rem;
+  cursor: pointer;
+  transition: all 300ms;
+  box-shadow: 6px 6px 14px rgba(163, 177, 198, 0.4), -6px -6px 14px rgba(255, 255, 255, 0.8);
+}
+
+.stats-cta-button:hover {
+  transform: scale(1.05);
+}
+
+.stats-cta-button:active {
+  transform: scale(0.98);
+}
+
+.stats-cta-button:focus {
+  outline: 2px solid #00b8b0;
+  outline-offset: 2px;
+}
+
+/* ===== RESPONSIVE BREAKPOINTS ===== */
+
+/* Tablet - 2 columns (640px+) */
+@media (min-width: 640px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop - 4 columns (1024px+) */
+@media (min-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Medium screens - larger title (768px+) */
+@media (min-width: 768px) {
+  .stats-title {
+    font-size: 3rem;
+  }
+}

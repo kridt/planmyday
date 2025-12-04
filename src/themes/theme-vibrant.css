@@ -1,0 +1,627 @@
+/* ==========================================
+   THEME 3: Bento Grid / Playful Modern
+   Apple-inspired grid, rounded, colorful
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+[data-theme="vibrant"] {
+  /* Typography - Friendly rounded */
+  --font-heading: 'DM Sans', -apple-system, sans-serif;
+  --font-body: 'DM Sans', -apple-system, sans-serif;
+
+  /* Base colors - Warm cream */
+  --bg-primary: #faf8f5;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-footer: #1c1c1e;
+
+  /* Accent - Warm orange to coral */
+  --accent-primary: #ff6b35;
+  --accent-secondary: #f7c59f;
+  --accent-gradient: linear-gradient(135deg, #ff6b35 0%, #ff8c42 50%, #ffd166 100%);
+  --accent-light: rgba(255, 107, 53, 0.1);
+
+  /* Text */
+  --text-primary: #1c1c1e;
+  --text-secondary: #48484a;
+  --text-muted: #8e8e93;
+  --text-light: #aeaeb2;
+
+  /* Soft colorful shadows */
+  --neu-shadow-xs: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --neu-shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.06);
+  --neu-shadow-md: 0 8px 30px rgba(0, 0, 0, 0.08);
+  --neu-shadow-lg: 0 16px 50px rgba(0, 0, 0, 0.1);
+  --neu-inset-sm: inset 0 2px 4px rgba(0, 0, 0, 0.04);
+  --neu-inset-md: inset 0 4px 8px rgba(0, 0, 0, 0.06);
+
+  /* Extra rounded */
+  --radius-sm: 16px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-xl: 36px;
+  --radius-full: 100px;
+}
+
+/* Global styles */
+[data-theme="vibrant"] body {
+  font-family: var(--font-body);
+  background: #faf8f5;
+}
+
+[data-theme="vibrant"] h1,
+[data-theme="vibrant"] h2,
+[data-theme="vibrant"] h3,
+[data-theme="vibrant"] h4 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Playful background */
+[data-theme="vibrant"] .app::before {
+  content: '';
+  position: fixed;
+  top: 10%;
+  right: 5%;
+  width: 400px;
+  height: 400px;
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.15) 0%, rgba(255, 209, 102, 0.15) 100%);
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+[data-theme="vibrant"] .app::after {
+  content: '';
+  position: fixed;
+  bottom: 10%;
+  left: 5%;
+  width: 350px;
+  height: 350px;
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.12) 0%, rgba(244, 114, 182, 0.12) 100%);
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* ==========================================
+   NAVBAR - Floating pill with emoji
+   ========================================== */
+
+[data-theme="vibrant"] .navbar-container {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+  border-radius: 100px;
+  padding: 12px 32px;
+}
+
+[data-theme="vibrant"] .navbar-logo {
+  color: #1c1c1e;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+[data-theme="vibrant"] .navbar-logo::before {
+  content: '📅 ';
+}
+
+[data-theme="vibrant"] .nav-link {
+  color: #48484a;
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 8px 16px;
+  border-radius: 100px;
+  transition: all 0.2s ease;
+}
+
+[data-theme="vibrant"] .nav-link:hover {
+  background: rgba(255, 107, 53, 0.1);
+  color: #ff6b35;
+}
+
+[data-theme="vibrant"] .nav-cta {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  color: white;
+  border-radius: 100px;
+  padding: 12px 24px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+}
+
+/* ==========================================
+   HERO - Centered with playful elements
+   ========================================== */
+
+[data-theme="vibrant"] .hero {
+  background: #faf8f5;
+  text-align: center;
+}
+
+[data-theme="vibrant"] .hero-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+[data-theme="vibrant"] .hero-content {
+  text-align: center;
+  max-width: 800px;
+}
+
+[data-theme="vibrant"] .hero-badge {
+  background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+  color: #ff6b35;
+  border-radius: 100px;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+[data-theme="vibrant"] .hero-badge::before {
+  content: '✨ ';
+}
+
+[data-theme="vibrant"] .hero-title {
+  font-size: clamp(2.5rem, 6vw, 4.5rem) !important;
+  line-height: 1.1 !important;
+  color: #1c1c1e;
+}
+
+[data-theme="vibrant"] .hero-title .gradient-text {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 50%, #ffd166 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-theme="vibrant"] .hero-subtitle {
+  font-size: 1.25rem;
+  color: #48484a;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+[data-theme="vibrant"] .hero-cta-group {
+  justify-content: center;
+}
+
+[data-theme="vibrant"] .hero-cta-primary {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  color: white;
+  border-radius: 16px;
+  padding: 18px 36px;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 8px 25px rgba(255, 107, 53, 0.35);
+}
+
+[data-theme="vibrant"] .hero-cta-secondary {
+  background: white;
+  border: 2px solid #e5e5e7;
+  color: #1c1c1e;
+  border-radius: 16px;
+  padding: 16px 32px;
+}
+
+[data-theme="vibrant"] .hero-cta-secondary:hover {
+  border-color: #ff6b35;
+  background: rgba(255, 107, 53, 0.05);
+}
+
+[data-theme="vibrant"] .hero-app-store-group {
+  justify-content: center;
+}
+
+[data-theme="vibrant"] .hero-app-store-button {
+  border-radius: 14px;
+}
+
+[data-theme="vibrant"] .hero-social-proof {
+  justify-content: center;
+}
+
+/* ==========================================
+   STATS - Colorful bento cards
+   ========================================== */
+
+[data-theme="vibrant"] .stats-section {
+  background: #faf8f5;
+}
+
+[data-theme="vibrant"] .stats-grid {
+  gap: 20px;
+}
+
+[data-theme="vibrant"] .stat-card {
+  background: white;
+  border: none;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  padding: 32px;
+}
+
+[data-theme="vibrant"] .stat-card:nth-child(1) {
+  background: linear-gradient(135deg, #fff5f0 0%, #ffe8db 100%);
+}
+
+[data-theme="vibrant"] .stat-card:nth-child(2) {
+  background: linear-gradient(135deg, #f0f7ff 0%, #dbeafe 100%);
+}
+
+[data-theme="vibrant"] .stat-card:nth-child(3) {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+}
+
+[data-theme="vibrant"] .stat-card:nth-child(4) {
+  background: linear-gradient(135deg, #fef3f2 0%, #fce7f3 100%);
+}
+
+[data-theme="vibrant"] .stat-icon-container {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="vibrant"] .stat-number {
+  color: #1c1c1e;
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+[data-theme="vibrant"] .stat-label {
+  color: #48484a;
+  font-weight: 500;
+}
+
+/* ==========================================
+   FEATURES - Bento grid layout
+   ========================================== */
+
+[data-theme="vibrant"] .features-section {
+  background: #faf8f5;
+}
+
+[data-theme="vibrant"] .features-title {
+  font-size: 2.75rem;
+}
+
+[data-theme="vibrant"] .features-divider {
+  background: linear-gradient(90deg, #ff6b35 0%, #ffd166 100%);
+  height: 4px;
+  border-radius: 2px;
+}
+
+[data-theme="vibrant"] .features-grid {
+  gap: 20px;
+}
+
+[data-theme="vibrant"] .feature-card {
+  background: white;
+  border: none;
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+[data-theme="vibrant"] .feature-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(255, 107, 53, 0.15);
+}
+
+[data-theme="vibrant"] .feature-icon-wrapper {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  border-radius: 20px;
+  width: 64px;
+  height: 64px;
+  box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+}
+
+[data-theme="vibrant"] .feature-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+[data-theme="vibrant"] .feature-description {
+  color: #48484a;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   APP SHOWCASE - Floating phones
+   ========================================== */
+
+[data-theme="vibrant"] .app-showcase-section {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 50%, #ffd166 100%);
+  padding: 100px 24px;
+}
+
+[data-theme="vibrant"] .app-showcase-title {
+  color: white;
+  font-size: 2.5rem;
+}
+
+[data-theme="vibrant"] .app-showcase-divider {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+[data-theme="vibrant"] .phone-frame {
+  background: #1c1c1e;
+  border-radius: 40px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="vibrant"] .phone-description h3 {
+  color: white;
+  font-weight: 600;
+}
+
+/* ==========================================
+   INTEGRATIONS - Pill cards
+   ========================================== */
+
+[data-theme="vibrant"] .integrations-section {
+  background: #faf8f5;
+}
+
+[data-theme="vibrant"] .integration-card {
+  background: white;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="vibrant"] .integration-card:hover {
+  box-shadow: 0 12px 30px rgba(255, 107, 53, 0.15);
+}
+
+/* ==========================================
+   TESTIMONIALS - Card carousel feel
+   ========================================== */
+
+[data-theme="vibrant"] .testimonials-section {
+  background: white;
+}
+
+[data-theme="vibrant"] .testimonials-title {
+  font-size: 2.5rem;
+}
+
+[data-theme="vibrant"] .testimonials-divider {
+  background: linear-gradient(90deg, #ff6b35 0%, #ffd166 100%);
+}
+
+[data-theme="vibrant"] .testimonials-grid {
+  gap: 24px;
+}
+
+[data-theme="vibrant"] .testimonial-card {
+  background: #faf8f5;
+  border: none;
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: none;
+}
+
+[data-theme="vibrant"] .testimonial-card:hover {
+  background: white;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="vibrant"] .testimonial-quote-icon {
+  color: #ff6b35;
+  opacity: 0.5;
+}
+
+[data-theme="vibrant"] .testimonial-quote {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #1c1c1e;
+}
+
+[data-theme="vibrant"] .testimonial-avatar {
+  background: linear-gradient(135deg, #ff6b35 0%, #ffd166 100%);
+  border-radius: 16px;
+}
+
+[data-theme="vibrant"] .testimonial-author-role {
+  color: #ff6b35;
+}
+
+/* ==========================================
+   PRICING - Rounded cards
+   ========================================== */
+
+[data-theme="vibrant"] .pricing-section {
+  background: #faf8f5;
+}
+
+[data-theme="vibrant"] .pricing-title {
+  font-size: 2.5rem;
+}
+
+[data-theme="vibrant"] .pricing-toggle {
+  background: white;
+  border: none;
+  border-radius: 100px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  padding: 6px;
+}
+
+[data-theme="vibrant"] .toggle-switch {
+  border-radius: 100px;
+}
+
+[data-theme="vibrant"] .toggle-knob {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  border-radius: 100px;
+}
+
+[data-theme="vibrant"] .pricing-grid {
+  gap: 24px;
+}
+
+[data-theme="vibrant"] .pricing-card {
+  background: white;
+  border: none;
+  border-radius: 28px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="vibrant"] .pricing-card:hover {
+  box-shadow: 0 16px 40px rgba(255, 107, 53, 0.12);
+}
+
+[data-theme="vibrant"] .pricing-card-popular {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  color: white;
+}
+
+[data-theme="vibrant"] .pricing-card-popular .pricing-tier-name,
+[data-theme="vibrant"] .pricing-card-popular .pricing-price,
+[data-theme="vibrant"] .pricing-card-popular .pricing-price-suffix,
+[data-theme="vibrant"] .pricing-card-popular .pricing-price-subtitle,
+[data-theme="vibrant"] .pricing-card-popular .pricing-feature {
+  color: white;
+}
+
+[data-theme="vibrant"] .pricing-card-popular .pricing-price {
+  -webkit-text-fill-color: white;
+}
+
+[data-theme="vibrant"] .pricing-badge {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 100px;
+}
+
+[data-theme="vibrant"] .pricing-price {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+}
+
+[data-theme="vibrant"] .pricing-feature-icon {
+  background: rgba(255, 107, 53, 0.1);
+}
+
+[data-theme="vibrant"] .pricing-cta {
+  border: 2px solid #e5e5e7;
+  border-radius: 14px;
+  font-weight: 600;
+}
+
+[data-theme="vibrant"] .pricing-cta:hover {
+  background: rgba(255, 107, 53, 0.1);
+  border-color: #ff6b35;
+  color: #ff6b35;
+}
+
+[data-theme="vibrant"] .pricing-cta-popular {
+  background: white;
+  color: #ff6b35;
+  border: none;
+  border-radius: 14px;
+}
+
+/* ==========================================
+   CONTACT - Friendly form
+   ========================================== */
+
+[data-theme="vibrant"] .contact-section {
+  background: #faf8f5;
+}
+
+[data-theme="vibrant"] .cta-title {
+  font-size: 2.75rem;
+}
+
+[data-theme="vibrant"] .cta-button,
+[data-theme="vibrant"] .form-submit {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+}
+
+[data-theme="vibrant"] .form-input,
+[data-theme="vibrant"] .form-textarea {
+  background: white;
+  border: 2px solid #e5e5e7;
+  border-radius: 16px;
+  box-shadow: none;
+}
+
+[data-theme="vibrant"] .form-input:focus,
+[data-theme="vibrant"] .form-textarea:focus {
+  border-color: #ff6b35;
+  box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.1);
+}
+
+[data-theme="vibrant"] .contact-info-card {
+  background: white;
+  border: none;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="vibrant"] .cta-card {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+  border-radius: 24px;
+}
+
+/* ==========================================
+   FOOTER - Dark with pops of color
+   ========================================== */
+
+[data-theme="vibrant"] .footer {
+  background: #1c1c1e;
+}
+
+[data-theme="vibrant"] .footer-brand-name {
+  background: linear-gradient(135deg, #ff6b35 0%, #ffd166 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-theme="vibrant"] .social-icon {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+[data-theme="vibrant"] .social-icon:hover {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+}
+
+[data-theme="vibrant"] .footer-link:hover {
+  color: #ff6b35;
+}
+
+/* Gradient text */
+[data-theme="vibrant"] .gradient-text {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 50%, #ffd166 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Scrollbar */
+[data-theme="vibrant"] ::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #ff6b35 0%, #ffd166 100%);
+  border-radius: 4px;
+}
+
+[data-theme="vibrant"] ::-webkit-scrollbar-track {
+  background: #faf8f5;
+}

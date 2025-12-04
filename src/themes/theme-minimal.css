@@ -1,0 +1,375 @@
+/* ==========================================
+   THEME 4: Minimal & Clean
+   Swiss/Scandinavian design, lots of whitespace
+   ========================================== */
+
+[data-theme="minimal"] {
+  /* Base colors - Pure whites and grays */
+  --bg-primary: #fafafa;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-footer: #111111;
+
+  /* Accent colors - Single accent (deep blue) */
+  --accent-primary: #2563eb;
+  --accent-secondary: #1d4ed8;
+  --accent-gradient: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  --accent-light: rgba(37, 99, 235, 0.05);
+
+  /* Text colors - High contrast */
+  --text-primary: #111111;
+  --text-secondary: #404040;
+  --text-muted: #737373;
+  --text-light: #a3a3a3;
+
+  /* Minimal shadows */
+  --shadow-light: rgba(255, 255, 255, 1);
+  --shadow-dark: rgba(0, 0, 0, 0.04);
+
+  /* Subtle shadows */
+  --neu-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --neu-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --neu-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --neu-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.1);
+
+  --neu-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.04);
+  --neu-inset-md: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+/* Body */
+[data-theme="minimal"] body {
+  background: #fafafa;
+}
+
+/* Remove background effects */
+[data-theme="minimal"] .app::before,
+[data-theme="minimal"] .app::after {
+  display: none;
+}
+
+/* Clean cards with subtle borders */
+[data-theme="minimal"] .neu-card,
+[data-theme="minimal"] .feature-card,
+[data-theme="minimal"] .stat-card,
+[data-theme="minimal"] .testimonial-card,
+[data-theme="minimal"] .pricing-card,
+[data-theme="minimal"] .contact-info-card {
+  background: white;
+  border: 1px solid #e5e5e5;
+  box-shadow: none;
+  border-radius: 8px;
+}
+
+[data-theme="minimal"] .neu-card:hover,
+[data-theme="minimal"] .feature-card:hover,
+[data-theme="minimal"] .stat-card:hover,
+[data-theme="minimal"] .pricing-card:hover {
+  border-color: #2563eb;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1);
+}
+
+/* Navbar - Ultra clean */
+[data-theme="minimal"] .navbar-container {
+  background: white;
+  border: 1px solid #e5e5e5;
+  box-shadow: none;
+  border-radius: 0;
+  max-width: 100%;
+  margin: 0;
+  padding: 16px 48px;
+}
+
+[data-theme="minimal"] .navbar {
+  padding: 0;
+}
+
+[data-theme="minimal"] .navbar-logo {
+  color: #111111;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+[data-theme="minimal"] .nav-link {
+  color: #737373;
+  font-weight: 500;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+[data-theme="minimal"] .nav-link:hover {
+  color: #111111;
+}
+
+[data-theme="minimal"] .nav-cta {
+  background: #111111;
+  color: white;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 12px 24px;
+}
+
+[data-theme="minimal"] .nav-cta:hover {
+  background: #2563eb;
+}
+
+/* Hero - Centered, minimal */
+[data-theme="minimal"] .hero {
+  background: #fafafa;
+}
+
+[data-theme="minimal"] .hero-title {
+  color: #111111;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+[data-theme="minimal"] .hero-subtitle {
+  color: #737373;
+  font-weight: 400;
+}
+
+[data-theme="minimal"] .hero-badge {
+  background: white;
+  border: 1px solid #e5e5e5;
+  color: #2563eb;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+[data-theme="minimal"] .hero-cta-primary {
+  background: #111111;
+  color: white;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+[data-theme="minimal"] .hero-cta-primary:hover {
+  background: #2563eb;
+}
+
+[data-theme="minimal"] .hero-cta-secondary {
+  background: transparent;
+  border: 1px solid #e5e5e5;
+  color: #111111;
+  border-radius: 4px;
+}
+
+[data-theme="minimal"] .hero-cta-secondary:hover {
+  border-color: #111111;
+}
+
+/* Sections */
+[data-theme="minimal"] section,
+[data-theme="minimal"] .features-section,
+[data-theme="minimal"] .stats-section,
+[data-theme="minimal"] .testimonials-section,
+[data-theme="minimal"] .pricing-section,
+[data-theme="minimal"] .contact-section,
+[data-theme="minimal"] .app-showcase-section,
+[data-theme="minimal"] .integrations-section {
+  background: #fafafa;
+}
+
+[data-theme="minimal"] .stats-section {
+  background: white;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* Section titles */
+[data-theme="minimal"] .features-title,
+[data-theme="minimal"] .app-showcase-title,
+[data-theme="minimal"] .testimonials-title,
+[data-theme="minimal"] .pricing-title,
+[data-theme="minimal"] .stats-title {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* Feature icons - Simple circle */
+[data-theme="minimal"] .feature-icon-wrapper {
+  background: #2563eb;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  box-shadow: none;
+}
+
+[data-theme="minimal"] .feature-title {
+  font-weight: 600;
+  font-size: 1.125rem;
+}
+
+/* Stats */
+[data-theme="minimal"] .stat-icon-container {
+  background: #f5f5f5;
+  border-radius: 50%;
+}
+
+[data-theme="minimal"] .stat-number {
+  color: #111111;
+  font-weight: 600;
+}
+
+/* Pricing - Clean lines */
+[data-theme="minimal"] .pricing-toggle {
+  background: white;
+  border: 1px solid #e5e5e5;
+}
+
+[data-theme="minimal"] .toggle-knob {
+  background: #111111;
+}
+
+[data-theme="minimal"] .pricing-card {
+  border-radius: 8px;
+}
+
+[data-theme="minimal"] .pricing-card-popular {
+  border: 2px solid #2563eb;
+}
+
+[data-theme="minimal"] .pricing-badge {
+  background: #2563eb;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+[data-theme="minimal"] .pricing-price {
+  color: #111111;
+  font-weight: 600;
+}
+
+[data-theme="minimal"] .pricing-cta {
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+}
+
+[data-theme="minimal"] .pricing-cta:hover {
+  border-color: #111111;
+  background: #111111;
+  color: white;
+}
+
+[data-theme="minimal"] .pricing-cta-popular {
+  background: #111111;
+  border-radius: 4px;
+}
+
+/* Form */
+[data-theme="minimal"] .form-input,
+[data-theme="minimal"] .form-textarea {
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+}
+
+[data-theme="minimal"] .form-input:focus,
+[data-theme="minimal"] .form-textarea:focus {
+  border-color: #111111;
+  box-shadow: none;
+}
+
+[data-theme="minimal"] .form-submit,
+[data-theme="minimal"] .cta-button {
+  background: #111111;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+[data-theme="minimal"] .form-submit:hover,
+[data-theme="minimal"] .cta-button:hover {
+  background: #2563eb;
+}
+
+/* Footer - Dark minimal */
+[data-theme="minimal"] .footer {
+  background: #111111;
+  border-top: none;
+}
+
+[data-theme="minimal"] .footer-brand-name {
+  color: white;
+  font-weight: 600;
+}
+
+[data-theme="minimal"] .footer-brand-tagline,
+[data-theme="minimal"] .footer-column-title,
+[data-theme="minimal"] .footer-link,
+[data-theme="minimal"] .footer-copyright {
+  color: #737373;
+}
+
+[data-theme="minimal"] .footer-link:hover {
+  color: white;
+}
+
+[data-theme="minimal"] .social-icon {
+  background: transparent;
+  border: 1px solid #333;
+  box-shadow: none;
+}
+
+[data-theme="minimal"] .social-icon:hover {
+  background: white;
+  border-color: white;
+  color: #111111;
+}
+
+/* Gradient text - Just blue */
+[data-theme="minimal"] .gradient-text {
+  background: #2563eb;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Dividers - Simple line */
+[data-theme="minimal"] .features-divider,
+[data-theme="minimal"] .app-showcase-divider,
+[data-theme="minimal"] .testimonials-divider {
+  background: #111111;
+  height: 2px;
+  width: 40px;
+}
+
+/* Phone mockups */
+[data-theme="minimal"] .phone-frame {
+  background: #111111;
+  border-radius: 32px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Testimonials */
+[data-theme="minimal"] .testimonial-avatar {
+  background: #111111;
+}
+
+[data-theme="minimal"] .testimonial-author-role {
+  color: #2563eb;
+}
+
+/* Scrollbar */
+[data-theme="minimal"] ::-webkit-scrollbar-thumb {
+  background: #111111;
+}
+
+[data-theme="minimal"] ::-webkit-scrollbar-track {
+  background: #e5e5e5;
+}
+
+/* Selection */
+[data-theme="minimal"] ::selection {
+  background: #2563eb;
+  color: white;
+}

@@ -1,0 +1,10 @@
+/* App.css - Main application styles */
+
+.app {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.app main {
+  position: relative;
+}

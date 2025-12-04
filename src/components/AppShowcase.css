@@ -1,0 +1,375 @@
+/* ==========================================
+   AppShowcase Component Styles
+   Realistic iPhone mockups with app screenshots
+   ========================================== */
+
+.app-showcase-section {
+  padding: var(--section-padding-y) var(--section-padding-x);
+  background: var(--bg-primary);
+  position: relative;
+  overflow: hidden;
+}
+
+.app-showcase-container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+}
+
+/* ==========================================
+   Header Styles
+   ========================================== */
+
+.app-showcase-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.app-showcase-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  letter-spacing: -0.02em;
+}
+
+.app-showcase-divider {
+  width: 80px;
+  height: 4px;
+  background: var(--accent-gradient);
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+/* ==========================================
+   Phones Grid Layout
+   ========================================== */
+
+.phones-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 60px;
+  align-items: center;
+  justify-items: center;
+}
+
+/* ==========================================
+   Phone Mockup Wrapper
+   ========================================== */
+
+.phone-mockup-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 280px;
+}
+
+/* ==========================================
+   Phone Frame - Realistic iPhone Design
+   ========================================== */
+
+.phone-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 19.5;
+  background: linear-gradient(145deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+  border-radius: 44px;
+  padding: 12px;
+  box-shadow:
+    0 25px 50px -12px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(255, 255, 255, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition: all var(--transition-base);
+}
+
+/* Glossy reflection effect */
+.phone-frame::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  border-radius: 44px 44px 0 0;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.phone-mockup-wrapper:hover .phone-frame {
+  transform: translateY(-8px);
+  box-shadow:
+    0 35px 60px -15px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* ==========================================
+   Side Buttons (Volume & Power)
+   ========================================== */
+
+/* Volume buttons (left side) */
+.phone-frame::after {
+  content: '';
+  position: absolute;
+  left: -3px;
+  top: 120px;
+  width: 3px;
+  height: 30px;
+  background: linear-gradient(180deg, #3a3a3a 0%, #1a1a1a 100%);
+  border-radius: 2px 0 0 2px;
+  box-shadow:
+    0 40px 0 #2a2a2a,
+    0 80px 0 #2a2a2a;
+}
+
+/* Power button (right side) */
+.phone-power-button {
+  position: absolute;
+  right: -3px;
+  top: 140px;
+  width: 3px;
+  height: 50px;
+  background: linear-gradient(180deg, #3a3a3a 0%, #1a1a1a 100%);
+  border-radius: 0 2px 2px 0;
+}
+
+/* ==========================================
+   Dynamic Island (Modern iPhone)
+   ========================================== */
+
+.phone-notch {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 28px;
+  background: #000;
+  border-radius: 20px;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Camera dot inside Dynamic Island */
+.phone-notch::before {
+  content: '';
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 10px;
+  height: 10px;
+  background: radial-gradient(
+    circle at 30% 30%,
+    #1a3a5c 0%,
+    #0d1f33 50%,
+    #000 100%
+  );
+  border-radius: 50%;
+  box-shadow:
+    inset 0 0 3px rgba(255, 255, 255, 0.2),
+    0 0 0 2px #111;
+}
+
+/* ==========================================
+   Phone Screen
+   ========================================== */
+
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  background: #000;
+  border-radius: 36px;
+  overflow: hidden;
+  position: relative;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.05),
+    inset 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Screen reflection */
+.phone-screen::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.03) 0%,
+    transparent 50%,
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: 2;
+}
+
+.phone-screenshot {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform var(--transition-slow);
+}
+
+.phone-mockup-wrapper:hover .phone-screenshot {
+  transform: scale(1.02);
+}
+
+/* ==========================================
+   Home Indicator (Bottom bar)
+   ========================================== */
+
+.phone-button {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 2px;
+  z-index: 10;
+}
+
+/* ==========================================
+   Phone Description
+   ========================================== */
+
+.phone-description {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.phone-description h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+/* ==========================================
+   Responsive Design
+   ========================================== */
+
+/* Tablet - 2 columns */
+@media (min-width: 768px) {
+  .phones-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 48px;
+  }
+
+  .phone-mockup-wrapper {
+    max-width: 240px;
+  }
+
+  .phone-frame {
+    border-radius: 40px;
+  }
+
+  .phone-screen {
+    border-radius: 32px;
+  }
+}
+
+/* Desktop - 3 columns */
+@media (min-width: 1024px) {
+  .phones-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+
+  .phone-mockup-wrapper {
+    max-width: 260px;
+  }
+
+  .app-showcase-header {
+    margin-bottom: 100px;
+  }
+}
+
+/* Large Desktop */
+@media (min-width: 1280px) {
+  .phones-grid {
+    gap: 60px;
+  }
+
+  .phone-mockup-wrapper {
+    max-width: 280px;
+  }
+}
+
+/* ==========================================
+   Accessibility - Reduced Motion
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .phone-mockup-wrapper:hover .phone-frame,
+  .phone-mockup-wrapper:hover .phone-screenshot {
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ==========================================
+   Focus States for Accessibility
+   ========================================== */
+
+.phone-mockup-wrapper:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 8px;
+  border-radius: var(--radius-lg);
+}
+
+/* ==========================================
+   Loading State (optional enhancement)
+   ========================================== */
+
+.phone-screenshot[src=""] {
+  background: linear-gradient(
+    90deg,
+    #1a1a1a 0%,
+    #2d2d2d 50%,
+    #1a1a1a 100%
+  );
+  background-size: 200% 100%;
+  animation: loading-shimmer 1.5s infinite;
+}
+
+@keyframes loading-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* ==========================================
+   Print Styles
+   ========================================== */
+
+@media print {
+  .phone-frame {
+    box-shadow: none;
+    border: 2px solid #333;
+  }
+}
+
+/* ==========================================
+   High Resolution Displays
+   ========================================== */
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .phone-screenshot {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}

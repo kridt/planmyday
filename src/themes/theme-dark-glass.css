@@ -1,0 +1,536 @@
+/* ==========================================
+   THEME 2: Bold Editorial / Magazine Style
+   Large typography, asymmetric layouts, dramatic
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap');
+
+[data-theme="dark-glass"] {
+  /* Typography - Serif headlines */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+
+  /* Base colors - High contrast B&W */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f5f5;
+  --bg-card: #ffffff;
+  --bg-footer: #0a0a0a;
+
+  /* Accent - Single bold red */
+  --accent-primary: #dc2626;
+  --accent-secondary: #b91c1c;
+  --accent-gradient: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+  --accent-light: rgba(220, 38, 38, 0.08);
+
+  /* Text - High contrast */
+  --text-primary: #0a0a0a;
+  --text-secondary: #404040;
+  --text-muted: #737373;
+  --text-light: #a3a3a3;
+
+  /* No soft shadows - sharp or none */
+  --neu-shadow-xs: none;
+  --neu-shadow-sm: none;
+  --neu-shadow-md: 0 20px 40px rgba(0, 0, 0, 0.1);
+  --neu-shadow-lg: 0 30px 60px rgba(0, 0, 0, 0.15);
+  --neu-inset-sm: none;
+  --neu-inset-md: none;
+
+  /* Sharp corners */
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-full: 0;
+}
+
+/* Global font override */
+[data-theme="dark-glass"] body {
+  font-family: var(--font-body);
+  background: #ffffff;
+}
+
+[data-theme="dark-glass"] h1,
+[data-theme="dark-glass"] h2,
+[data-theme="dark-glass"] h3,
+[data-theme="dark-glass"] h4 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+/* Remove background effects */
+[data-theme="dark-glass"] .app::before,
+[data-theme="dark-glass"] .app::after {
+  display: none;
+}
+
+/* ==========================================
+   NAVBAR - Minimal line
+   ========================================== */
+
+[data-theme="dark-glass"] .navbar {
+  padding: 0;
+}
+
+[data-theme="dark-glass"] .navbar-container {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  border-bottom: 1px solid #e5e5e5;
+  max-width: 100%;
+  padding: 20px 60px;
+  margin: 0;
+}
+
+[data-theme="dark-glass"] .navbar-logo {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0a0a0a;
+  letter-spacing: -0.02em;
+}
+
+[data-theme="dark-glass"] .nav-link {
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #737373;
+}
+
+[data-theme="dark-glass"] .nav-link:hover {
+  color: #0a0a0a;
+}
+
+[data-theme="dark-glass"] .nav-cta {
+  background: #0a0a0a;
+  color: white;
+  border-radius: 0;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 14px 28px;
+}
+
+/* ==========================================
+   HERO - Large editorial typography
+   ========================================== */
+
+[data-theme="dark-glass"] .hero {
+  background: #ffffff;
+  min-height: 100vh;
+  padding-top: 180px !important;
+}
+
+[data-theme="dark-glass"] .hero-container {
+  max-width: 1400px;
+}
+
+[data-theme="dark-glass"] .hero-content {
+  text-align: left;
+}
+
+[data-theme="dark-glass"] .hero-badge {
+  background: transparent;
+  border: 1px solid #0a0a0a;
+  color: #0a0a0a;
+  border-radius: 0;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  padding: 8px 16px;
+  box-shadow: none;
+}
+
+[data-theme="dark-glass"] .hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(3.5rem, 8vw, 7rem) !important;
+  line-height: 1 !important;
+  font-weight: 700;
+  color: #0a0a0a;
+  margin-bottom: 2rem;
+}
+
+[data-theme="dark-glass"] .hero-title .gradient-text {
+  background: none;
+  -webkit-text-fill-color: #dc2626;
+  color: #dc2626;
+  font-style: italic;
+}
+
+[data-theme="dark-glass"] .hero-subtitle {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #737373;
+  max-width: 500px;
+  line-height: 1.7;
+}
+
+[data-theme="dark-glass"] .hero-cta-group {
+  gap: 16px;
+}
+
+[data-theme="dark-glass"] .hero-cta-primary {
+  background: #0a0a0a;
+  color: white;
+  border-radius: 0;
+  padding: 18px 36px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  box-shadow: none;
+}
+
+[data-theme="dark-glass"] .hero-cta-primary:hover {
+  background: #dc2626;
+}
+
+[data-theme="dark-glass"] .hero-cta-secondary {
+  background: transparent;
+  border: 1px solid #0a0a0a;
+  color: #0a0a0a;
+  border-radius: 0;
+  padding: 18px 36px;
+}
+
+[data-theme="dark-glass"] .hero-app-store-group {
+  display: none;
+}
+
+[data-theme="dark-glass"] .hero-social-proof {
+  margin-top: 60px;
+}
+
+/* ==========================================
+   SECTIONS - Editorial spacing
+   ========================================== */
+
+[data-theme="dark-glass"] section {
+  background: #ffffff;
+  padding: 120px 60px;
+}
+
+[data-theme="dark-glass"] .stats-section {
+  background: #0a0a0a;
+  color: white;
+}
+
+[data-theme="dark-glass"] .stats-title,
+[data-theme="dark-glass"] .stats-subtitle {
+  color: white;
+}
+
+[data-theme="dark-glass"] .stat-card {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-left: 1px solid rgba(255,255,255,0.2);
+  border-radius: 0;
+  padding-left: 30px;
+}
+
+[data-theme="dark-glass"] .stat-icon-container {
+  display: none;
+}
+
+[data-theme="dark-glass"] .stat-number {
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  color: white;
+  font-weight: 700;
+}
+
+[data-theme="dark-glass"] .stat-label {
+  color: rgba(255,255,255,0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.8rem;
+}
+
+/* ==========================================
+   FEATURES - Magazine grid
+   ========================================== */
+
+[data-theme="dark-glass"] .features-section {
+  background: #f5f5f5;
+}
+
+[data-theme="dark-glass"] .features-title {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+}
+
+[data-theme="dark-glass"] .features-divider {
+  display: none;
+}
+
+[data-theme="dark-glass"] .features-grid {
+  gap: 0;
+}
+
+[data-theme="dark-glass"] .feature-card {
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 0;
+  padding: 50px 40px;
+  box-shadow: none;
+}
+
+[data-theme="dark-glass"] .feature-card:hover {
+  background: #0a0a0a;
+  border-color: #0a0a0a;
+}
+
+[data-theme="dark-glass"] .feature-card:hover .feature-title,
+[data-theme="dark-glass"] .feature-card:hover .feature-description {
+  color: white;
+}
+
+[data-theme="dark-glass"] .feature-icon-wrapper {
+  background: #0a0a0a;
+  border-radius: 0;
+  width: 60px;
+  height: 60px;
+  box-shadow: none;
+}
+
+[data-theme="dark-glass"] .feature-card:hover .feature-icon-wrapper {
+  background: #dc2626;
+}
+
+[data-theme="dark-glass"] .feature-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* ==========================================
+   APP SHOWCASE - Full width dramatic
+   ========================================== */
+
+[data-theme="dark-glass"] .app-showcase-section {
+  background: #0a0a0a;
+  padding: 150px 60px;
+}
+
+[data-theme="dark-glass"] .app-showcase-title {
+  color: white;
+  font-family: var(--font-heading);
+  font-size: 3rem;
+}
+
+[data-theme="dark-glass"] .app-showcase-divider {
+  background: #dc2626;
+  height: 3px;
+  width: 60px;
+}
+
+[data-theme="dark-glass"] .phone-frame {
+  border-radius: 24px;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.5);
+}
+
+[data-theme="dark-glass"] .phone-description h3 {
+  color: white;
+  font-family: var(--font-heading);
+}
+
+/* ==========================================
+   TESTIMONIALS - Quote focused
+   ========================================== */
+
+[data-theme="dark-glass"] .testimonials-section {
+  background: #ffffff;
+}
+
+[data-theme="dark-glass"] .testimonials-title {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+}
+
+[data-theme="dark-glass"] .testimonials-divider {
+  display: none;
+}
+
+[data-theme="dark-glass"] .testimonial-card {
+  background: transparent;
+  border: none;
+  border-top: 1px solid #e5e5e5;
+  border-radius: 0;
+  padding: 40px 0;
+  box-shadow: none;
+}
+
+[data-theme="dark-glass"] .testimonial-quote-icon {
+  display: none;
+}
+
+[data-theme="dark-glass"] .testimonial-quote {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: #0a0a0a;
+}
+
+[data-theme="dark-glass"] .testimonial-rating {
+  display: none;
+}
+
+[data-theme="dark-glass"] .testimonial-avatar {
+  background: #0a0a0a;
+  border-radius: 0;
+}
+
+/* ==========================================
+   PRICING - Minimal table style
+   ========================================== */
+
+[data-theme="dark-glass"] .pricing-section {
+  background: #f5f5f5;
+}
+
+[data-theme="dark-glass"] .pricing-title {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+}
+
+[data-theme="dark-glass"] .pricing-toggle {
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+[data-theme="dark-glass"] .toggle-switch {
+  border-radius: 0;
+}
+
+[data-theme="dark-glass"] .toggle-knob {
+  background: #0a0a0a;
+  border-radius: 0;
+}
+
+[data-theme="dark-glass"] .pricing-card {
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+[data-theme="dark-glass"] .pricing-card-popular {
+  border: 2px solid #0a0a0a;
+}
+
+[data-theme="dark-glass"] .pricing-badge {
+  background: #0a0a0a;
+  border-radius: 0;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+[data-theme="dark-glass"] .pricing-price {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  color: #0a0a0a;
+  -webkit-text-fill-color: #0a0a0a;
+}
+
+[data-theme="dark-glass"] .pricing-cta {
+  border: 1px solid #e5e5e5;
+  border-radius: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.8rem;
+}
+
+[data-theme="dark-glass"] .pricing-cta-popular {
+  background: #0a0a0a;
+  border-radius: 0;
+}
+
+/* ==========================================
+   CONTACT - Split layout
+   ========================================== */
+
+[data-theme="dark-glass"] .contact-section {
+  background: white;
+}
+
+[data-theme="dark-glass"] .cta-title {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+}
+
+[data-theme="dark-glass"] .cta-button {
+  background: #0a0a0a;
+  border-radius: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+[data-theme="dark-glass"] .form-input,
+[data-theme="dark-glass"] .form-textarea {
+  border: none;
+  border-bottom: 1px solid #e5e5e5;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+[data-theme="dark-glass"] .form-input:focus,
+[data-theme="dark-glass"] .form-textarea:focus {
+  border-bottom-color: #0a0a0a;
+  box-shadow: none;
+}
+
+[data-theme="dark-glass"] .contact-info-card {
+  border-radius: 0;
+  border: 1px solid #e5e5e5;
+  box-shadow: none;
+}
+
+/* ==========================================
+   FOOTER - Minimal
+   ========================================== */
+
+[data-theme="dark-glass"] .footer {
+  background: #0a0a0a;
+  border-top: none;
+}
+
+[data-theme="dark-glass"] .footer-brand-name {
+  font-family: var(--font-heading);
+  color: white;
+  -webkit-text-fill-color: white;
+}
+
+[data-theme="dark-glass"] .social-icon {
+  border-radius: 0;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  box-shadow: none;
+}
+
+[data-theme="dark-glass"] .social-icon:hover {
+  background: white;
+  color: #0a0a0a;
+}
+
+/* Gradient text override */
+[data-theme="dark-glass"] .gradient-text {
+  background: none;
+  -webkit-text-fill-color: #dc2626;
+  color: #dc2626;
+}
+
+/* Scrollbar */
+[data-theme="dark-glass"] ::-webkit-scrollbar-thumb {
+  background: #0a0a0a;
+}
+
+[data-theme="dark-glass"] ::-webkit-scrollbar-track {
+  background: #e5e5e5;
+}
